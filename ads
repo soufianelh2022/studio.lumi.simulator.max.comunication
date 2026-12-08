@@ -71,8 +71,8 @@
     }
   },
   "popup": {
-    "enabled": false,
-    "url": "",
+    "enabled": true,
+    "url": "https://play.google.com/store/apps/details?id=app.maks.chat.calls",
     "title": "Ведутся технические работы",
     "message": "В нашем приложении временно проводятся технические работы. Подробнее — по ссылке ниже.",
     "buttonText": "Открыть ссылку",
