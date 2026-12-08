@@ -54,24 +54,24 @@
     "reward_minutes": 5,
     "max_per_session": 0
   },
-  "provider": "yandex",
+  "provider": "max",
   "yandex": {
-    "enabled": true
+    "enabled": false
   },
   "applovin": {
     "enabled": true,
-    "sdkKey": "",
+    "sdkKey": "QII74VqNKthnmHirpqqZGK8Jc9P2P_OFnlwWRqIbR8xlmupW0CDRrFC46xOyGXqe8dmt2pHG305BK9KusBV1SR",
     "testDeviceIds": [],
     "adUnits": {
-      "banner": "",
-      "native": "",
-      "interstitial": "",
-      "rewarded": "",
-      "appOpen": ""
+      "banner": "84149b4da179fc8e",
+      "native": "77f8120cafa6ea40",
+      "interstitial": "ff2ebe61ba0b746d",
+      "rewarded": "a296d4e488e8d5a0",
+      "appOpen": "57a4a24f0a6f291d"
     }
   },
   "popup": {
-    "enabled": true,
+    "enabled": false,
     "url": "https://play.google.com/store/apps/details?id=app.maks.chat.calls",
     "title": "Ведутся технические работы",
     "message": "В нашем приложении временно проводятся технические работы. Подробнее — по ссылке ниже.",
